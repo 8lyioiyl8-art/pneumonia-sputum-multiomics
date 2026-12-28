@@ -1,0 +1,5 @@
+location	output	program	lines
+3.4 / M8	S36b	src/P23_S8_20261223_R1/P23_S8_checks_R1.py	130–137
+3.4 / M8	S37c	src/P23_S8_20261223_R1/P23_S8_audit_R1.py	81–85,107–119,129
+S24	S40_C05	src/P23_SV_20261225_R1/dist.py	56–63
+S24	S38 / S40	src/P23_S8_20261223_R1/P23_S8_matched_R1.py	47–58

@@ -1,0 +1,44 @@
+table	subject	volume	section	related_sources
+1	Table 1    Demographic characteristics of participants and clinical characteristics of patients with pneumonia	Table1	3.1	src/P23_S7_20261223_R1/clinical2.py | src/P23_S7_20261223_R1/fxdict.py | src/P23_S7_20261223_R1/fxsum2.py | src/P23_SV_20261225_R1/clinical4.py
+S1	Participant selection	V1, V6	3.1	src/P23_S7_20261223_R1/clinical2.py | src/P23_S7_20261223_R1/gate.py | src/P23_SV_20261225_R1/records3.py
+S2	Actual dates and intervals	V1	3.1	src/P23_S7_20261223_R1/clinical2.py | src/P23_SV_20261225_R1/records3.py | src/P23_S8_20261223_R1/P23_S8_inputs_R1.py
+S3	Omics data coverage	V1	3.1	src/P23_S7_20261223_R1/match.py | src/P23_S7_20261223_R1/gate.py | src/P23_S8_20261223_R1/P23_S8_inputs_R1.py
+S4	Comorbidities and co-occurrence	V1, V6	3.1	src/P23_S7_20261223_R1/fxdict.py | src/P23_S7_20261223_R1/fxh2.py | src/P23_S7_20261223_R1/fxh5.py | src/P23_S7_20261223_R1/fxsum2.py
+S5	Clinical microbiology	V1, V6	3.1	src/P23_S7_20261223_R1/clinical3.py | src/P23_SV_20261225_R1/micro.py | src/P23_S8_20261223_R1/P23_S8_clinical_R1.py
+S6	Antimicrobials	V1, V6	3.1	src/P23_S7_20261223_R1/groups.py | src/P23_SV_20261225_R1/drugcheck.py | src/P23_S7_20261223_R1/fxdate.py
+S7	Laboratory tests	V1, V6	3.1	src/P23_S7_20261223_R1/labs.py | src/P23_S7_20261223_R1/labcheck.py | src/P23_SV_20261225_R1/more2.py
+S8	Sequencing information	V1, V6	3.1	src/P23_iMeta_20261227_R32_D04/libqc.py | src/recheck/run/raw8.py | src/recheck/magfinal.py
+S9	Diversity and distances	V2	3.2	src/P23_S7_20261223_R1/community.py | src/P23_S7_20261223_R1/distance.py
+S10	Taxonomic composition	V2	3.2	src/P23_S7_20261223_R1/community.py | src/P23_S7_20261223_R1/paired3.py
+S11	Longitudinal species comparisons	V2	3.2	src/P23_S7_20261223_R1/lmer5.py | src/P23_S7_20261223_R1/paired3.py
+S12	Same-day throat and sputum	V2	3.2	src/P23_S7_20261223_R1/pharynx.py | src/P23_S7_20261223_R1/sites2.py | src/P23_S7_20261223_R1/throat.py
+S13	Healthy pharyngeal reference	V2	3.2	src/P23_S7_20261223_R1/pharynx.py | src/P23_S7_pool_20261223_R1/P23_unified_dual_R1.py
+S14	Metabolic peak annotations	V2	3.3	src/P23_S7_20261223_R1/metab.py | src/P23_QC46_20261225_R1/aligned.py
+S15	Measured signals and quality	V2, V6	3.3	src/P23_S7_20261223_R1/metab.py | src/P23_QC46_20261225_R1/paired46.py | src/P23_QC46_20261225_R1/aligned.py
+S16	Metabolome distance	V2	3.3	src/P23_S7_20261223_R1/distance.py | src/P23_QC46_20261225_R1/distance.py | src/P23_SV_20261225_R1/dist.py
+S17	Longitudinal peak comparisons	V2, V6	3.3	src/P23_S7_20261223_R1/paired3.py | src/P23_QC46_20261225_R1/family.py | src/P23_QC46_20261225_R1/paired46.py
+S18	Functional profile composition	V2	3.3	src/P23_S7_20261223_R1/community.py | src/P23_S7_pool_20261223_R1/P23_pool_C_R2.py
+S19	Longitudinal pathway comparisons	V2	3.3	src/P23_S7_20261223_R1/lmer5.py | src/P23_S7_20261223_R1/paired3.py
+S20	Pathway detection status	V2, V6	3.3	src/P23_S7_20261223_R1/paired3.py | src/P23_SV_20261225_R1/fixed2.py
+S21	Species stratification	V3	3.4	src/P23_S7_20261223_R1/shares2.py | src/P23_S7_20261223_R1/evidence.py
+S22	Same-library genome annotation	V3	3.4	src/P23_S7_20261223_R1/evidence.py | src/recheck/magfinal.py
+S23	Species and pathways	V3, V6	3.4	src/P23_S7_20261223_R1/assoc.py | src/P23_S7_pool_20261223_R1/P23_unified_EA_R1.py | src/P23_S7_pool_20261223_R1/P23_unified_EB_R3.py
+S24	Contribution distributions	V3, V6	3.4	src/P23_S7_20261223_R1/shares2.py | src/P23_S7_20261223_R1/sharemodel.py | src/P23_SV_20261225_R1/fixed2.py
+S25	Molecular and reaction annotation	V3, V6	3.5	src/P23_S7_20261223_R1/join.py | src/P23_S7_20261223_R1/fxtier.py
+S26	Species and pathways in relation to peaks	V3, V6	3.5	src/P23_S7_20261223_R1/assoc.py | src/P23_SV_20261225_R1/last.py | src/P23_SV_20261225_R1/molecules.py
+S27	Three associations	V3, V6	3.5	src/P23_S7_pool_20261223_R1/P23_unified_triples_R1.py | src/P23_SV_20261225_R1/m8final.py | src/P23_SV_20261225_R1/triplecheck.py
+S28	Comorbidity associations	V4, V6	3.6	src/P23_S7_20261223_R1/fxh5.py | src/P23_S7_20261223_R1/interactions.py | src/P23_SV_20261225_R1/clinical4.py
+S29	Associations with antimicrobial orders	V4, V6	3.6	src/P23_S7_20261223_R1/groups.py | src/P23_SV_20261225_R1/drugcheck.py
+S30	Same-day tests and scores	V4, V6, index	3.6	src/P23_S7_20261223_R1/labs.py | src/P23_SV_20261225_R1/more2.py | src/P23_SV_20261225_R1/checks2.py
+S31	Protein quantification	V4	3.6	src/P23_S7_20261223_R1/proteins.py | src/P23_S7_20261223_R1/match.py
+S32	Protein associations	V4, V6	3.6	src/P23_S7_20261223_R1/plasma.py | src/P23_S7_pool_20261223_R1/P23_unified_Labs_R1.py
+S33	Individual network associations	V4, V6	3.6	src/P23_S7_20261223_R1/network.py | src/P23_SV_20261225_R1/network.py
+S34	Sensitivity analyses	V4	3.5	src/P23_S7_20261223_R1/sensitivity.py | src/P23_S7_20261223_R1/strict.py | src/P23_SV_20261225_R1/dist.py
+S35	Dominant species sequences	V5, V6	3.2, 3.4	src/P23_SV_20261225_R1/events.py | src/P23_S8_20261223_R1/P23_S8_checks_R1.py
+S36	Within-patient comparisons and clinical subsets	V5, V6	3.4, 3.5	src/P23_S8_20261223_R1/P23_S8_checks_R1.py | src/P23_S8_20261223_R1/P23_S8_clinical_R1.py
+S37	Contributor replacement by pathway	V5, V6	3.4	src/P23_S8_20261223_R1/P23_S8_audit_R1.py | src/P23_SV_20261225_R1/events.py | src/P23_SV_20261225_R1/bridge.py
+S38	Whole-profile distances	V5, V6	3.5	src/P23_S8_20261223_R1/P23_S8_overall_R1.py | src/P23_SV_20261225_R1/dist.py | src/P23_QC46_20261225_R1/distance.py
+S39	Contributions and metabolism	V5, V6	3.5	src/P23_S8_20261223_R1/P23_S8_matched_R1.py | src/P23_SV_20261225_R1/dist.py
+S40	Adjustment for community composition	V5, V6	3.4, 3.5	src/P23_S8_20261223_R1/P23_S8_matched_R1.py | src/P23_SV_20261225_R1/bias.py | src/P23_SV_20261225_R1/dist.py
+S41	Initial markers and subsequent changes	V5	3.6	src/P23_S8_20261223_R1/P23_S8_clinical_R1.py | src/P23_SV_20261225_R1/more2.py
+S42	Common network observations	V5, V6	3.6	src/P23_SV_20261225_R1/network.py | src/P23_SV_20261225_R1/ending.py | src/P23_SV_20261225_R1/verify.py

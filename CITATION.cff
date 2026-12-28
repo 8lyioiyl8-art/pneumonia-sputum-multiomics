@@ -1,0 +1,25 @@
+# The version identifies the planned first release.
+cff-version: 1.2.0
+message: "Please cite the version of this software you used. Cite the accompanying study separately when referring to its findings."
+type: software
+title: "Analysis and visualization code for longitudinal sputum multi-omics in pneumonia"
+authors:
+  - family-names: "LIU"
+    given-names: "Yang"
+version: "1.0.0"
+repository-code: "https://github.com/8lyioiyl8-art/pneumonia-sputum-multiomics"
+license: MIT
+abstract: >-
+  Analysis and visualization code for a longitudinal study of pneumonia
+  using paired metagenomic and untargeted metabolomic measurements from
+  deep-cough sputum. The code tracks microbial community composition and
+  species contributions to metabolic pathways and relates within-admission
+  changes in microbial profiles to changes in the measured metabolome.
+  Reanalysis requires approved access to the underlying study data.
+keywords:
+  - pneumonia
+  - sputum microbiota
+  - metagenomics
+  - metabolomics
+  - longitudinal analysis
+  - species contributions

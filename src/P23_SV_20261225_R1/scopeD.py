@@ -1,0 +1,18 @@
+exec(open('common.py').read())
+mt=pd.DataFrame(meta['admissions']);sel=mt[mt.fixed_group=='原肺炎病例']
+print('sampleset',sel.shape,[(k,w.shape,len(w[w.admission_id.isin(A.adm)])) for k,w in pd.DataFrame(meta['samples']).groupby('sample_type')])
+print('member',list(meta['memberships'][0]),list(meta['pair_members'][0]))
+print('detect',pd.DataFrame(meta['detections']).groupby(['modality','sample_type','batch'],dropna=False).size().head(15).to_dict())
+print('sels',sel.membership_reason.str.contains('痰双组学至少一轮').sum(),sel.membership_reason.str.contains('痰双组学至少两轮').sum(),sel.patient_id.nunique())
+print('rawad',list(sel.raw_fields.iloc[0].keys())[14:50])
+print('mag',list(L['by'][U[0]]),list(pd.DataFrame(meta['detections']).raw_fields.iloc[0])[:30])
+print('hist0',list(pd.DataFrame(meta['detections']).columns))
+for nm in ['rr_labmain.tsv','rr_labpairs.tsv','rr_labs.tsv','out_historic_labs01_01_labs.tsv.gz']:
+ z=table(B/nm);print(nm,len(z),list(z)[:30])
+print('abx',list(ab)[:28])
+print('prior',table(J/'out_H05levels.tsv.gz').query("id=='MN9894' and exposure=='penicillin_beta_lactamase_inhibitor' and type=='prior_primary'")[['period','n0','n1','adjusted_beta','adjusted_q']].to_string(index=False))
+print('species_key',list(pd.read_csv(B/'out_D04.tsv.gz',sep='\t',nrows=1)))
+print('mag_keys',[(f.name) for f in B.glob('*.pkl')][:42])
+print('qc',list(by[U[0]]))
+print('assays',A.assign(bat=pd.DataFrame(L['cov']).T.loc[U].recorded_batch).bat.nunique())
+print('ad2',list(adm)[16:62])

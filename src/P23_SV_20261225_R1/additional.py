@@ -1,0 +1,28 @@
+exec(open('clinical4.py').read().split('ep=P.parent')[0])
+od=raw0('Orders');od=od[od.admission_id.isin(g.index)]
+known=od.medication_generic_name_en.str.lower()
+flag=~known.isin(['','nystatin','amphotericin b'])
+g['mapped']=g.index.isin(od[flag].admission_id)
+g['executed']=g.index.isin(ab.admission_id)
+print('order2',save(g.groupby('group').agg(stays=('mapped','size'),mapped=('mapped','sum')).reset_index(),'D22_order'))
+print('executed',pd.crosstab(g[g.group=='in'].mapped,g[g.group=='in'].executed))
+z=np.load(J/'E04_first_final.npz',allow_pickle=True);print('z',list(z))
+if 'q' in z: print('zq',z['q'].shape,(z['q']<.05).sum())
+x=table('res/D05_cases.tsv').filter(items=['episode','patient','first','dx_rows','history','count','drug_records','ABX','pneumonia','infection','chiefTime','shortMention','histEntries'])
+y=table('res/D11_raw.tsv')
+x=x.merge(y,how='outer',left_on=['episode','patient','first'],right_on=['stay','patient','first'],validate='1:1')
+print('joint',x.shape,x.episode.count(),x.stay.count())
+g['mapped0']=g['mapped'].astype(int);x['mapped_orders']=x.episode.map({eid[k]:g.at[k,'mapped0'] for k in eid})
+x['batch']=x.episode.map(dict(zip(A.adm.map(eid),pd.DataFrame(L['cov']).T.loc[U].recorded_batch)))
+x['status48']='未见可独立裁定的症状起点';x['enrolment']='临床判定原件待核'
+save(x,'D23_linked')
+print('P4OD',g.groupby('group').mapped.sum().to_dict())
+print('compare',len(table('res/E02_FDR.tsv')),table('res/E02_FDR.tsv').equal.sum(),table('res/E05_compare.tsv').eval('n==equal').sum())
+for f0 in sorted(Path('res').glob('*.tsv')):
+ if f0.name[:3] in ['D01','D02','D03','D05']:continue
+ if re.search(r'\b(?:MG|SP|PA|P23|AD)-[0-9]{4,}\b|(?:\d{4}-\d\d-\d\d )',f0.read_text()):print("checkID",f0)
+print('rawcol',table('res/D11_raw.tsv').iloc[:1].values[0].tolist()[:15])
+print('stats',table('res/D13_labs.tsv').groupby(['source','mode']).size().to_dict())
+print('covstats',table('res/A09_focus.tsv').query('all4==True')[['f','gap','A','B','Acoverage','Bcoverage']].values)
+print('s37ab',old('S37d').groupby('ab').size().to_dict())
+print('manifestcheck',Path('P23_R16_20261225.sha256').read_text(encoding='utf-8-sig')[:180])

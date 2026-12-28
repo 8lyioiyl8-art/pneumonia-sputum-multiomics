@@ -1,0 +1,8 @@
+# Unpinned module inventory. See RUNBOOK.md for stage-specific requirements.
+matplotlib
+Pillow
+openpyxl
+python-docx
+xlrd
+PyMuPDF
+lxml
