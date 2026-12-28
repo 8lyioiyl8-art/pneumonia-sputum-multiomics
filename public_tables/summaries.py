@@ -59,9 +59,9 @@ def public():
  for f,g in sorted(group(D[a],lambda r:r['f']).items()):
   ps={(x['A'],x['B']) for x in g}
   out.append([f]+counts(g)+[sum(flag(x,k) for x in g) for k in ('strict','clear','cov')]+[len(ps),sum((q,p)in ps for p,q in ps)//2])
- assert [sum(r[k] for r in out)for k in (7,8,9)]==[1193,1435,1073]
+ assert [sum(r[k] for r in out)for k in (7,8,9)]==[1193,1435,1381]
  assert len(out)==256 and sum(r[1] for r in out)==2517 and sum(r[-1]>0 for r in out)==127
- assert sum(r[4] for r in out)==275 and sum(r[6]for r in out)==20
+ assert sum(r[4] for r in out)==345 and sum(r[6]for r in out)==21
  tab(a,['Pathway','Events','Patients','Admissions','Strict 3','MAG','All 4','Ratio','Gap','Coverage','Directions','Bidirectional pairs'],out,'2,517 events in 78 patients and 85 admissions. Counts overlap across pathways. Directions count ordered species pairs. See S37f for contributors and direction, and Notes for restrictions.')
  a='S37g';out=[]
  for f,g in sorted(group(D[a],lambda r:r['f']).items()):

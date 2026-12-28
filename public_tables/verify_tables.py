@@ -30,7 +30,7 @@ def run(root):
     check(d['S36a_Self_comparisons'][0][1:2]==(23,) and d['S36a_Self_comparisons'][0][4]==19,'S36a')
     check(sorted([r[2:4] for r in d['S38a_Distances']])==[(96,86)]*2+[(98,88)]*2,'S38a')
     c=fields['S37d']
-    check([sum(r[c[h]] for r in d['S37d']) for h in ['Events','Strict 3','All 4','Ratio','Gap','Coverage']]==[2517,275,20,1193,1435,1073] and sum(bool(r[c['Bidirectional pairs']]) for r in d['S37d'])==127,'S37d')
+    check([sum(r[c[h]] for r in d['S37d']) for h in ['Events','Strict 3','All 4','Ratio','Gap','Coverage']]==[2517,345,21,1193,1435,1381] and sum(bool(r[c['Bidirectional pairs']]) for r in d['S37d'])==127,'S37d')
     check([sum(r[i] for r in d['S37g']) for i in (1,5,6)]==[36,2,0],'S37g')
     check([r[2]for r in d['S37j']]==[187,214,198,176,143,120,216,179,165],'Figure 4c')
     check(sum(r[2]for r in d['S20_Paired_detection'] if r[1]=='Both')==209,'S20')

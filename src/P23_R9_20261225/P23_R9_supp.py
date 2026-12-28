@@ -151,7 +151,7 @@ def render(n):
   yl(w,[f'R{str(o.gap)[0]}–R{str(o.gap)[1]} · {o.patients}人' for _,o in b.iterrows()])
  if n==6:
   f,z,w=duo('咽部物种与健康参照','咽部功能与健康参照')
-  b=T('B06_C05').query("source=='REFERENCE_complete'").dropna(subset=['q']);b['round']=b.hypothesis_id.str.split(':').str[-1].str[:2]
+  b=T('B06_C05').query("source=='REFERENCE_complete'").loc[lambda d:d.feature_identity.str.startswith('MG_SPECIES|')].dropna(subset=['q']);b['round']=b.hypothesis_id.str.split(':').str[-1].str[:2]
   for i,(zz,m,e) in enumerate([(z,b,'effect'),(w,T('C08healthy'),'beta')]):
    for j,h in enumerate(rs):
     q=m[m['round']==h].dropna(subset=['q']);zz.scatter(q[e],-np.log10(q.q.clip(lower=1e-40)),alpha=.37,c=pal[j],s=8,label=h,rasterized=False)
@@ -222,7 +222,7 @@ def render(n):
   yl(w,[f'R{str(o.gap)[0]}–R{str(o.gap)[1]} · {o.patients}人' for _,o in b.iterrows()])
  if n==6:
   f,z,w=duo('咽部物种与健康参照','咽部功能与健康参照')
-  b=T('B06_C05').query("source=='REFERENCE_complete'").dropna(subset=['q']);b['round']=b.hypothesis_id.str.split(':').str[-1].str[:2]
+  b=T('B06_C05').query("source=='REFERENCE_complete'").loc[lambda d:d.feature_identity.str.startswith('MG_SPECIES|')].dropna(subset=['q']);b['round']=b.hypothesis_id.str.split(':').str[-1].str[:2]
   for i,(zz,m,e) in enumerate([(z,b,'effect'),(w,T('C08healthy'),'beta')]):
    for j,h in enumerate(rs):
     q=m[m['round']==h].dropna(subset=['q']);zz.scatter(q[e],-np.log10(q.q.clip(lower=1e-40)),alpha=.37,c=pal[j],s=8,label=h,rasterized=False)

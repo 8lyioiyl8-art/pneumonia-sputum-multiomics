@@ -51,7 +51,7 @@ for gap,ii,jj in spans(A):
     tv=1-sum(min(vv,c.get(k,0))for k,vv in b.items())
     lead=set(k for k in b if b[k]==t);lead2=set(k for k in c if c[k]==tx)
     frac=abs(log(F.at[j,f])-log(F.at[i,f]))
-    long.append([len(allp),f,max(tv,0),float(lead!=lead2)if len(lead)==len(lead2)==1 else np.nan,abs(tx-t),abs(nx-n),frac,abs(np.log2(F.at[j,f]/F.at[i,f])) if min(F.at[i,f],F.at[j,f])>0 else np.nan,min(s/w,sx/w),min(len(b),len(c)),t,tx,n,nx])
+    long.append([len(allp),f,max(tv,0),float(lead!=lead2)if len(lead)==len(lead2)==1 else np.nan,abs(tx-t),abs(nx-n),frac,abs(np.log2(F.at[j,f]/F.at[i,f])) if min(F.at[i,f],F.at[j,f])>0 else np.nan,min(s/w,sx/wx),min(len(b),len(c)),t,tx,n,nx])
   allp.append(r)
 d=pd.DataFrame(allp);l=pd.DataFrame(long,columns='row f tv lead conc n2 frac fold cover nsp t0 t1 n0 n1'.split())
 assert len(d)==317 and len(d.dropna(subset=['fc']))==311 and l.tv.between(0,1).all()

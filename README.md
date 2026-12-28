@@ -1,5 +1,7 @@
 # Analysis and visualization code for longitudinal sputum multi-omics in pneumonia
 
+**Version 1.0.1.** This release corrects how pathway coverage is calculated for paired specimens. At each visit, the proportion assigned to species uses the total abundance of that pathway at the same visit. The analysis then takes the smaller of the two proportions. Figure S6a displays species estimates only, retaining the original multiple-testing correction across the full set of tests. To reproduce the updated summaries, regenerate the affected outputs before checking the workbooks listed in [public_tables/release.tsv](public_tables/release.tsv).
+
 **Software author**  LIU Yang
 
 This repository contains selected analysis, visualization and verification scripts for the study *Changes in the deep-cough sputum microbiota during pneumonia accompany a redistribution of species contributions to metabolic pathways and dynamic changes in the metabolome*.

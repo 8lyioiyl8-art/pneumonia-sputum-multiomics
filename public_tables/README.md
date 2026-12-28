@@ -1,10 +1,10 @@
 # Checking the twelve worksheets
 
-Use Python 3.11 or above and openpyxl. In the code root, run the following against the original released workbook files without resaving them.
+Use Python 3.11 or above and openpyxl. In the code root, run the following against the workbooks listed in release.tsv without resaving them.
 
     python -B public_tables/verify_tables.py PATH_TO_RELEASED_WORKBOOKS
 
-The verifier checks the four file digests, worksheet columns, row counts and selected numerical invariants. The release.tsv dictionary identifies the inputs and the meaning of each worksheet. The other source indexes describe the production analyses and artwork. The verified figures are unchanged.
+The verifier checks the four file digests, worksheet columns, row counts and selected numerical invariants. The release.tsv dictionary identifies the inputs and the meaning of each worksheet. The other source indexes describe the production analyses and artwork. Figure 4c retains the approved cases and displayed precision. Figure S6a is restricted to species estimates. Use the original workbook files that match the SHA-256 digests in release.tsv.
 
 ## With separate approval only
 
