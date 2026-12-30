@@ -5,7 +5,7 @@ title: "Analysis and visualization code for longitudinal sputum multi-omics in p
 authors:
   - family-names: "LIU"
     given-names: "Yang"
-version: "1.0.1"
+version: "1.0.2"
 repository-code: "https://github.com/8lyioiyl8-art/pneumonia-sputum-multiomics"
 license: MIT
 abstract: >-

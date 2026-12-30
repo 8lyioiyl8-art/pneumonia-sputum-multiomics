@@ -1,6 +1,8 @@
 # Analysis and visualization code for longitudinal sputum multi-omics in pneumonia
 
-**Version 1.0.1.** This release corrects how pathway coverage is calculated for paired specimens. At each visit, the proportion assigned to species uses the total abundance of that pathway at the same visit. The analysis then takes the smaller of the two proportions. Figure S6a displays species estimates only, retaining the original multiple-testing correction across the full set of tests. To reproduce the updated summaries, regenerate the affected outputs before checking the workbooks listed in [public_tables/release.tsv](public_tables/release.tsv).
+**Version 1.0.2.** This release matches the public workbooks with revised notes for Tables S26, S39c and S35. The revised files are V3, V5, V6 and Table_index.xlsx. No analysis code, plotting code or reported values changed. Use the workbook files as supplied with the study. The software archive contains no workbook or participant data.
+
+**Version 1.0.1.** This version corrected how pathway coverage is calculated for paired specimens. At each visit, the proportion assigned to species uses the total abundance of that pathway at the same visit. The analysis then takes the smaller of the two proportions. Figure S6a displays species estimates only, retaining the original multiple-testing correction across the full set of tests. The v1.0.1 archive retains its original workbook manifest. For the updated supplementary files, use the manifest supplied with v1.0.2.
 
 **Software author**  LIU Yang
 
@@ -41,6 +43,16 @@ An optional [example](examples/distance.py) uses two artificial distributions of
 These analyses describe genetic potential. They do not measure metabolic flux or establish functional compensation.
 
 ## Check the accompanying worksheets
+
+Run the commands from the unzipped code directory. Install openpyxl in your Python environment if needed. No other project files or internal manifests are required. The software self-check and the workbook check are separate. The latter stops before reading worksheet data if any required file is missing or has a different digest. Never edit the manifest to force a match.
+
+To check the complete public supplement, retain the original Tables directory and its Reported subdirectory. Run this command from the software root with Python 3.11 or later and openpyxl.
+
+```sh
+python -B public_tables/verify_tables.py --complete "/path/to/Tables"
+```
+
+This checks 41 original files against public_tables/supplement.sha256 and runs the 12 worksheet checks below. SHA-256 verifies file identity only. Do not resave the workbooks or replace the manifests.
 
 Readers with the four matching supplementary workbooks and `openpyxl` can check 12 worksheets independently of the individual records. Place the original, unmodified reader copies in one directory. Replace the path below with that directory.
 

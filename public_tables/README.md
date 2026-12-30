@@ -6,6 +6,23 @@ Use Python 3.11 or above and openpyxl. In the code root, run the following again
 
 The verifier checks the four file digests, worksheet columns, row counts and selected numerical invariants. The release.tsv dictionary identifies the inputs and the meaning of each worksheet. The other source indexes describe the production analyses and artwork. Figure 4c retains the approved cases and displayed precision. Figure S6a is restricted to species estimates. Use the original workbook files that match the SHA-256 digests in release.tsv.
 
+## Matching the workbooks
+
+The directory passed to the command must contain these original public files directly.
+
+- S37_S42_Events_and_associations.xlsx
+- S37_S42_Examples_and_estimates.xlsx
+- V5_S35-S42.xlsx
+- V6_Additional_results.xlsx
+
+Check the files from the corresponding study supplement, without opening and saving them in a spreadsheet editor. Notes and formatting can change the digest of an entire workbook even if its data are identical. If a check fails, obtain matching originals and check the software version. Do not edit release.tsv. Running verify.py alone checks the code distribution only.
+
+The command above checks the four workbooks and the twelve worksheets named in release.tsv. For the complete supplement, including the table index, use the command below with the original Tables directory and its Reported subdirectory.
+
+    python -B public_tables/verify_tables.py --complete PATH_TO_TABLES
+
+The complete check verifies the SHA-256 digests of nine workbooks and 32 TSV files listed in supplement.sha256, then runs the twelve worksheet checks. Neither command recomputes the S26 or S39c corrections or refits study models.
+
 ## With separate approval only
 
 Inside the authorized environment, copy worksheet_inputs.tsv and summaries.py into an empty working directory containing the four **controlled** workbooks under the listed names. Never combine the public and controlled files in the same folder. Run the following there without Python optimization flags.
